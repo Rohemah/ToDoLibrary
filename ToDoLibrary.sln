@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoLibrary", "ToDoLibrary\ToDoLibrary.csproj", "{2BF48CBB-BE5C-4779-8808-D7EC44F61371}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoApp", "ToDoApp\ToDoApp.csproj", "{87B51C14-1B73-4FCE-A340-94B82AF11917}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BF48CBB-BE5C-4779-8808-D7EC44F61371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BF48CBB-BE5C-4779-8808-D7EC44F61371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BF48CBB-BE5C-4779-8808-D7EC44F61371}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BF48CBB-BE5C-4779-8808-D7EC44F61371}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87B51C14-1B73-4FCE-A340-94B82AF11917}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87B51C14-1B73-4FCE-A340-94B82AF11917}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87B51C14-1B73-4FCE-A340-94B82AF11917}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87B51C14-1B73-4FCE-A340-94B82AF11917}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B71E4DE-E763-4A9A-BC6D-811BF4660232}
+	EndGlobalSection
+EndGlobal
